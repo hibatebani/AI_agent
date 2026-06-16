@@ -1,0 +1,4 @@
+langchain_core :  high level framwork that allows us to build AI app 
+langgraph.prebuilt :complex framwork that allows us three to build AI agent 
+langchain_openai  : allows us to use ai within langchain and langGraph 
+dotenv  : to interact with .env file  
